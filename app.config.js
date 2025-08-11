@@ -31,7 +31,16 @@ module.exports = {
       firebaseStorageBucket: process.env.FIREBASE_STORAGE_BUCKET,
       firebaseMessagingSenderId: process.env.FIREBASE_MESSAGING_SENDER_ID,
       firebaseAppId: process.env.FIREBASE_APP_ID,
-      firebaseMeasurementId: process.env.FIREBASE_MEASUREMENT_ID
+      firebaseMeasurementId: process.env.FIREBASE_MEASUREMENT_ID,
+      eas: {
+        projectId: "340fc4ad-54d0-40eb-8847-45f2d1b92afa"
+      }
+    },
+    updates: {
+      url: "https://u.expo.dev/340fc4ad-54d0-40eb-8847-45f2d1b92afa"
+    },
+    runtimeVersion: {
+      policy: "appVersion"
     }
   }
 };

@@ -27,11 +27,11 @@ A mobile task management app built with React Native (TypeScript), Firebase Auth
 
 ## Deployment Steps
 1. `expo login` (create free account).
-2. `expo publish` (deploys to Expo servers).
-3. Live URL: https://expo.dev/@yourusername/task-manager (scan QR in Expo Go on iOS).
+2. `eas update` (deploys to Expo servers).
+3. Live URL: https://expo.dev/@davepovanhu/task-manager (scan QR in Expo Go on iOS/Android).
    - Or share the published URL for others to open in Expo Go.
 
-Deployed URL: [Insert your published Expo URL here after running `expo publish`]
+Deployed URL: https://expo.dev/@davepovanhu/task-manager
 
 ## Extras
 - Security: Rules restrict to own data.
